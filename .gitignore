@@ -1,0 +1,35 @@
+# 构建产物
+build/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.a
+*.pdb
+*.ilk
+*.exp
+
+# 数据库文件与日志（运行期生成，不进仓库）
+*.db
+*.dat
+data/
+*.log
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.user
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
