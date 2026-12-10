@@ -14,6 +14,6 @@
 ---
 
 ## 2026-12-10
-- 今天完成：装好 C++ 工具链（GCC 16.2.0 / Make 4.4.1 / GDB 18.1 / CMake 4.5.1）；建项目骨架；初始化 git 仓库并推送 GitHub。
+- 今天完成：装好 C++ 工具链（GCC 16.2.0 / Make 4.4.1 / GDB 18.1 / CMake 4.5.1）；建项目骨架；初始化 git 仓库并推送 GitHub；**写完 `docs/spec.md`（语法/类型转换/NULL 三值逻辑/错误码）和 `docs/storage-format.md`（页头、槽、记录编码、索引页、RID）**。
 - 卡在哪 / 怎么解决的：GitHub 直连不通，改用本地代理 127.0.0.1:7890 推送成功。
-- 明天第一件事：写 docs/spec.md 的语法清单和类型系统，把 SQL 子集定下来。
+- 明天第一件事：按 storage-format 实现 DiskManager 与 SlottedPage，先把"写一页、读回来、字节完全一致"跑通。
